@@ -1,5 +1,5 @@
 # Mon Portfolio Personnel
-Bienvenue sur mon portfolio ! Ce site présente mes projets et compétences en développement web.
+Bienvenue sur mon portfolio ! Ce site présente mes projets et compétences en développement 
 
 ## Technologies utilisées- HTML5- CSS3- Git & GitHub- GitHub Pages pour l’hébergement
 
@@ -21,3 +21,6 @@ Ce site est automatiquement déployé sur GitHub Pages à chaque push sur la bra
 ## Contact
 
 N’hésitez pas à me contacter pour toute question ou opportunité !
+
+## Voir le site en ligne
+[Visiter mon portfolio](https://ibzocraft.github.io/mon-portfolio/)
